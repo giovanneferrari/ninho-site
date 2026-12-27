@@ -447,6 +447,57 @@ h2 em{font-family:var(--display);font-weight:700;font-style:normal;letter-spacin
 
 /* Preview only: recolor the yellow accent of the approved Pitó raster logo, retaining neutral blacks and whites. */
 .pito-lockup img{filter:url(#pito-cognac)}
+
+/* Mobile masthead — more visual weight, legible brand lockup and comfortable tap target. */
+@media(max-width:680px){
+ .top{min-height:34px;padding:8px 14px;display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1.35;letter-spacing:.01em}
+ .nav{height:88px;padding:0 clamp(12px,3.8vw,22px);gap:10px}
+ .nav .pito-brand{gap:12px;min-width:0;flex:0 0 auto}
+ .nav .pito-lockup{width:clamp(100px,29vw,129px)}
+ .nav .product-brand{padding-left:12px;min-height:42px}
+ .nav .ninho-wordmark{width:clamp(81px,24vw,109px)}
+ .nav .bag{flex:none;min-height:44px;padding:8px 11px;gap:6px;font-size:12px}
+}
+@media(max-width:360px){
+ .nav{height:82px;padding-inline:10px;gap:7px}
+ .nav .pito-brand{gap:8px}
+ .nav .pito-lockup{width:96px}
+ .nav .product-brand{padding-left:8px;min-height:38px}
+ .nav .ninho-wordmark{width:79px}
+ .nav .bag{padding:7px 9px;gap:5px}
+}
+
+/* Cognac study — warm architectural surfaces, light configurator and charcoal anchor. */
+:root{--cognac:#B98155;--cognac-shadow:#71472E;--cognac-tint:#F1DDCA;--cognac-espresso:#302016}
+.cinema{background:var(--cognac-shadow)}
+.cinematic{background:radial-gradient(ellipse at 78% 48%,#DBB995 0%,#C5946D 32%,#A66E48 59%,#71472E 96%)}
+.cinema-glow{background:radial-gradient(ellipse at 72% 68%,#F1DDCA28,transparent 52%),linear-gradient(90deg,#71472E33 0%,transparent 63%)}
+.route-orbit{border-color:#F1DDCA48}.orbit-b{border-color:#F1DDCA35}
+.cinematic .hero-copy h1{color:var(--mineral)}
+.cinematic .hero-copy h1 em{color:#F7E6D4}
+.cinematic .hero-copy p{color:#FFF5EC}
+.cinematic .hero-copy .btn,.life-copy .btn{background:var(--ink);color:var(--mineral);border-color:var(--ink)}
+.cinematic .hero-copy .btn:hover,.life-copy .btn:hover{background:var(--cognac-espresso);color:var(--mineral);border-color:var(--cognac-espresso)}
+.cinema-meter{background:#F7E6D447}.cinema-meter span{background:#F7E6D4}
+.hero-scene::after{background:linear-gradient(90deg,#71472Efa 0%,#71472Eed 22%,#71472Ec9 36%,#71472E4b 56%,transparent 73%),linear-gradient(0deg,#71472E80 0%,transparent 23%)}
+.scene-caption{background:#302016b0}
+.cinema::before{background:#EAD8C7}
+.cinema::after{background:var(--mineral)}
+.origin{background:var(--cognac);color:var(--ink)}
+.origin::before{background:#71472E}
+.origin::after{background:var(--mineral)}
+.origin-visual{background:var(--cognac-shadow);box-shadow:0 30px 60px #4A2D214d}
+.origin-copy h2,.origin-copy h2 em{color:var(--ink)}
+.origin-copy .eyebrow{color:var(--ink)!important}
+.origin-copy p{color:var(--cognac-espresso)}
+.origin-copy .btn.outline{border-color:var(--ink);color:var(--ink)}
+.origin-copy .btn.outline:hover{background:var(--ink);color:var(--mineral)}
+footer{background:var(--ink)}
+@media(max-width:680px){
+ .cinematic{background:radial-gradient(ellipse at 50% 27%,#D9B593 0%,#B98155 28%,#9C6845 52%,#71472E 82%)}
+ .hero-scene::after{background:linear-gradient(180deg,transparent 0%,transparent 21%,#71472E00 30%,#71472Eba 42%,#71472E 55%,#71472E 100%)}
+}
+
 </style>
 <!-- Font licenses: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
